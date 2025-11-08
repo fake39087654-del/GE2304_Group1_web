@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sample Web App Interface</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+        header {
+            background: #2b2d42;
+            color: #fff;
+            padding: 15px 20px;
+            text-align: center;
+        }
+        nav {
+            background: #8d99ae;
+            padding: 10px 20px;
+        }
+        nav a {
+            color: #fff;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+        .container {
+            display: flex;
+            margin: 20px;
+        }
+        aside {
+            width: 200px;
+            background: #edf2f4;
+            padding: 15px;
+            margin-right: 20px;
+            border-radius: 8px;
+        }
+        main {
+            flex: 1;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            min-height: 300px;
+            box-shadow: 0 0 6px #ccc;
+        }
+        footer {
+            background: #2b2d42;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            position:fixed;
+            width: 100%;
+            bottom:0;
+        }
+        /* Responsive rules */
+        @media (max-width: 700px) {
+            .container {
+                flex-direction: column;
+            }
+            aside {
+                margin: 0 0 20px 0;
+                width: 100%;
+            }
+            footer {
+                position:static;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Web App</h1>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Profile</a>
+        <a href="#">Settings</a>
+        <a href="#">Logout</a>
+    </nav>
+    <div class="container">
+        <aside>
+            <h2>Sidebar Menu</h2>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Messages</a></li>
+                <li><a href="#">Tasks</a></li>
+            </ul>
+        </aside>
+        <main>
+            <h2>Welcome!</h2>
+            <p>This is a sample interface for your app or website. You can modify the layout, colors, and content as needed. All the features are coded in plain HTML and CSS for easy customization and are fully runnable in a browser.</p>
+        </main>
+    </div>
+    <footer>
+        &copy; 2025 My Web App. All rights reserved.
+    </footer>
+</body>
+</html>
